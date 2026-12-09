@@ -20,7 +20,7 @@ export default function Navbar() {
           {links.map(id => (
             <li key={id}><a href={`#${id}`} className={active === id ? 'is-active' : ''} aria-current={active === id ? 'page' : undefined} onClick={() => setOpen(false)}>{id[0].toUpperCase() + id.slice(1)}</a></li>
           ))}
-          <li><a className="btn btn--small" href={profile.resume} download>Download resume</a></li>
+          <li><a className="btn btn--small" href="/src/assets/Dhinesh_Resume.pdf" download>Download resume</a></li>
         </ul>
       </nav>
     </header>
