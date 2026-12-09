@@ -1,4 +1,5 @@
 import { profile } from '../data'
+import Myimg from '../assets/Dhinesh_profile_pic.png'
 export default function Hero() {
   return (
     <section id="home" className="hero">
@@ -17,7 +18,7 @@ export default function Hero() {
 
   <div className="codecard__photo">
     <img
-      src="/public/Dhinesh_profile_pic.png"
+      src={Myimg}
       alt="My Profile"
       className="profile-pic"
     />
