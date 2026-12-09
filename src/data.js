@@ -6,7 +6,7 @@ export const profile = {
   years: '2.4+', email: 'dhineshmaadhu@gmail.com',
   linkedin: 'https://www.linkedin.com/in/dhinesh-m-03267032a/',
   github: 'https://github.com/Dhineshmds',
-  resume: './assets/resume.pdf',
+  resume: './assets/Dhinesh_Resume.pdf',
 }
 export const about = {
   summary: 'Proficient software engineer with developing and maintaining high-performance systems using Spring Boot and Hibernate. Experienced in developing web applications with emphasis on clean code, maintainability, security and performance. Strong collaborator with a track record of delivering on-time and on-budget projects and initiatives.',
